@@ -1,0 +1,16 @@
+.env
+*.key
+__pycache__/
+*.py[cod]
+*.egg-info/
+venv/
+.venv/
+*.mp4
+*.avi
+*.mov
+*.pt
+*.onnx
+*.asv
+*.slxc
+.DS_Store
+Thumbs.db
